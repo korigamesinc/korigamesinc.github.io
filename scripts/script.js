@@ -1,1 +1,1 @@
-document.getElementById("year").innerHTML = new Date().getFullYear();
+document.getElementById('year').innerHTML = `&copy; ${new Date().getFullYear()} | Kori Games Inc. | All rights reserved.`
