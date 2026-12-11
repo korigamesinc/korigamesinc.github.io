@@ -1,53 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-   <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>Kori Games Inc. | About</title>
-   <link rel="stylesheet" href="styles/style.css">
-   <link rel="icon" type="image/png" href="images/logo.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Kori Games Inc., its mission, and its approach to game development.">
+  <title>About | Kori Games Inc.</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/logo.png">
 </head>
-
 <body>
-   <header>
-      <img id="logo" src="images/logo.png" alt="Logo">
-
-      <a class="link" href="index.html">HOME</a>
-      <a class="link" href="games.html">GAMES</a>
-      <a class="link" href="devlog.html">DEVLOG</a>
-      <a class="link" href="about.html">ABOUT</a>
-   </header>
-
-   <main>
-
-   </main>
-
-   <footer>
-      <a href="https://www.tiktok.com/@korigamesinc" class="socials">
-         <img class="logo" src="images/tiktok.png" alt="TikTok">
-      </a>
-
-      <a href="https://www.instagram.com/kori.games.inc" class="socials">
-         <img class="logo" src="images/instagram.png" alt="Instagram">
-      </a>
-
-      <a href="https://www.x.com/@KoriGamesInc" class="socials">
-         <img class="logo" src="images/twitter.png" alt="(X) Twitter">
-      </a>
-
-      <a href="https://discordapp.com/users/1542411121669967894" class="socials">
-         <img class="logo" src="images/discord.png" alt="Discord">
-      </a>
-
-      <a href="https://www.youtube.com/@KoriGamesInc" class="socials">
-         <img class="logo" src="images/youtube.png" alt="YouTube">
-      </a>
-
-      <p id="year"></p>
-   </footer>
-
-   <script defer src="scripts/script.js"></script>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header"><nav class="nav-wrap" aria-label="Main navigation">
+    <a class="brand" href="index.html" aria-label="Kori Games Inc. home"><img src="images/logo.png" alt=""><span class="brand-name">Kori Games Inc.</span></a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">☰</button>
+    <div class="nav-links" id="nav-links"><a href="index.html">Home</a><a href="games.html">Games</a><a href="devlog.html">Devlog</a><a class="active" href="about.html" aria-current="page">About</a></div>
+  </nav></header>
+  <main id="main-content">
+    <header class="page-heading"><p class="eyebrow">Who we are</p><h1>Ideas into worlds.</h1><p>Kori Games Inc. is an independent studio focused on thoughtful, original player experiences.</p></header>
+    <section class="section about-grid" aria-label="About the studio">
+      <article class="card"><span class="card-number">OUR MISSION</span><div><h3>Make games worth remembering</h3><p>We bring fresh ideas to life with care, creativity, and a focus on the player.</p></div></article>
+      <article class="card"><span class="card-number">OUR APPROACH</span><div><h3>Small team. Big curiosity.</h3><p>We experiment, learn in the open, and refine every detail until an idea becomes an experience people can enjoy.</p></div></article>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><div class="social-links" aria-label="Social links">
+    <a class="socials" href="https://www.tiktok.com/@korigamesinc" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><img src="images/tiktok.png" alt=""></a><a class="socials" href="https://www.instagram.com/kori.games.inc" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="images/instagram.png" alt=""></a><a class="socials" href="https://www.x.com/@KoriGamesInc" target="_blank" rel="noopener noreferrer" aria-label="X"><img src="images/twitter.png" alt=""></a><a class="socials" href="https://discordapp.com/users/1542411121669967894" target="_blank" rel="noopener noreferrer" aria-label="Discord"><img src="images/discord.png" alt=""></a><a class="socials" href="https://www.youtube.com/@KoriGamesInc" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><img src="images/youtube.png" alt=""></a>
+  </div><p id="year"></p></div></footer>
+  <script defer src="scripts/script.js"></script>
 </body>
-
 </html>

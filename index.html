@@ -1,99 +1,72 @@
-<!-- The actual website (home page) -->
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-   <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>Kori Games Inc.</title>
-   <link rel="stylesheet" href="style.css">
-   <link rel="icon" type="image/png" href="images/logo.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kori Games Inc. creates original games and shares development updates.">
+  <title>Kori Games Inc. | Independent Game Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/logo.png">
 </head>
-
 <body>
-   <!-- Logo, hyperlinks (I think...) -->
-   <header>
-      <img id="logo" src="images/logo.png" alt="Logo">
-
-      <a class="link" href="index.html">HOME</a>
-      <a class="link" href="games.html">GAMES</a>
-      <a class="link" href="devlog.html">DEVLOG</a>
-      <a class="link" href="about.html">ABOUT</a>
-   </header>
-
-   <!-- Header (H1) -->
-   <div id="header">
-      <h1>Kori Games Inc.</h1>
-   </div>
-
-
-
-
-
-
-
-
-   <div class="container">
-      <!-- On its own -->
-      <aside class="sidebar">
-         <p>
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quasi atque illo ipsa autem accusamus quae nihil esse cum dignissimos, voluptas cupiditate culpa quisquam neque sint. Vitae saepe excepturi fugiat sequi? 
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus natus suscipit iure ipsum, voluptatibus magnam modi pariatur omnis assumenda. Doloremque at voluptas nulla, nihil illo optio voluptatum nemo aliquid dolore!
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit tenetur inventore nostrum repudiandae quia fugiat deserunt. Ipsum dolores expedita adipisci sapiente consectetur autem accusantium. Commodi quaerat labore hic enim assumenda.
-         </p>
-      </aside>
-
-      <!-- Main contains 2 div elements -->
-      <main class="main-content">
-         
-         <!-- Contains 3 article elements -->
-            <article class="post" id="upper">
-               <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis nulla esse eum fuga deleniti rerum illo animi dolor, repellendus ipsa officiis delectus dolorum sapiente, facere optio amet excepturi quod vel.</p>
-            </article>
-   
-            <article class="post" id="middle">
-               <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea reprehenderit cupiditate facilis libero odio nisi doloribus. Neque laboriosam quaerat saepe. Neque dolorem quasi, a illum nulla nam error quaerat consequuntur.</p>
-            </article>
-   
-            <article class="post" id="lower">
-               <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure nisi sequi veritatis cumque provident quibusdam, laborum dolorum? Rerum aliquam culpa, aliquid, at dolorum unde nemo quibusdam doloribus neque architecto fugit.</p>
-            </article>
-      </main>
-   </div>
-
-
-
-
-
-
-
-
-   <!-- Copyright, year, social links -->
-   <footer>
-      <a href="https://www.tiktok.com/@korigamesinc" class="socials">
-         <img class="logo" src="images/tiktok.png" alt="TikTok">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Kori Games Inc. home">
+        <img src="images/logo.png" alt="">
+        <span class="brand-name">Kori Games Inc.</span>
       </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a class="active" href="index.html" aria-current="page">Home</a>
+        <a href="games.html">Games</a>
+        <a href="devlog.html">Devlog</a>
+        <a href="about.html">About</a>
+      </div>
+    </nav>
+  </header>
 
-      <a href="https://www.instagram.com/kori.games.inc" class="socials">
-         <img class="logo" src="images/instagram.png" alt="Instagram">
-      </a>
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Independent game studio</p>
+        <h1 id="hero-title">Play beyond <span>boundaries.</span></h1>
+        <p>Kori Games Inc. is creating memorable worlds, thoughtful mechanics, and experiences made to stay with you.</p>
+        <div class="hero-actions">
+          <a class="button" href="games.html">Explore games</a>
+          <a class="button secondary" href="devlog.html">Follow development</a>
+        </div>
+      </div>
+      <div class="hero-mark" aria-hidden="true">
+        <img src="images/logo.png" alt="">
+      </div>
+    </section>
 
-      <a href="https://www.x.com/@KoriGamesInc" class="socials">
-         <img class="logo" src="images/twitter.png" alt="(X) Twitter">
-      </a>
+    <section class="section" aria-labelledby="studio-heading">
+      <div class="section-heading">
+        <h2 id="studio-heading">Built with intention</h2>
+        <p>One small team, a shared love of games, and a growing collection of ideas.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card"><span class="card-number">01 / CREATE</span><div><h3>Original worlds</h3><p>Distinctive concepts built from the ground up, with art and gameplay working together.</p></div></article>
+        <article class="card"><span class="card-number">02 / SHARE</span><div><h3>Open development</h3><p>Follow the process, discover new ideas, and get a closer look at work in progress.</p></div></article>
+        <article class="card"><span class="card-number">03 / PLAY</span><div><h3>Player-first</h3><p>Clear, engaging experiences that respect players and invite curiosity.</p></div></article>
+      </div>
+    </section>
+  </main>
 
-      <a href="https://discordapp.com/users/1542411121669967894" class="socials">
-         <img class="logo" src="images/discord.png" alt="Discord">
-      </a>
-
-      <a href="https://www.youtube.com/@KoriGamesInc" class="socials">
-         <img class="logo" src="images/youtube.png" alt="YouTube">
-      </a>
-
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="social-links" aria-label="Social links">
+        <a class="socials" href="https://www.tiktok.com/@korigamesinc" target="_blank" rel="noopener noreferrer" aria-label="Kori Games on TikTok"><img src="images/tiktok.png" alt=""></a>
+        <a class="socials" href="https://www.instagram.com/kori.games.inc" target="_blank" rel="noopener noreferrer" aria-label="Kori Games on Instagram"><img src="images/instagram.png" alt=""></a>
+        <a class="socials" href="https://www.x.com/@KoriGamesInc" target="_blank" rel="noopener noreferrer" aria-label="Kori Games on X"><img src="images/twitter.png" alt=""></a>
+        <a class="socials" href="https://discordapp.com/users/1542411121669967894" target="_blank" rel="noopener noreferrer" aria-label="Contact Kori Games on Discord"><img src="images/discord.png" alt=""></a>
+        <a class="socials" href="https://www.youtube.com/@KoriGamesInc" target="_blank" rel="noopener noreferrer" aria-label="Kori Games on YouTube"><img src="images/youtube.png" alt=""></a>
+      </div>
       <p id="year"></p>
-   </footer>
-
-   <script defer src="scripts/script.js"></script>
+    </div>
+  </footer>
+  <script defer src="scripts/script.js"></script>
 </body>
-
 </html>
